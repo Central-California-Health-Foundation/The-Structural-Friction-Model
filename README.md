@@ -142,3 +142,16 @@ The interaction between Transaction Costs and Cognitive Bandwidth is visualized 
 16. Fresno Economic Opportunities Commission. (2025). *Community Needs Assessment Executive Summary*.
 
 17. Kern County Public Health. (2022). *Community Health Needs Assessment (CHNA)*.
+
+---
+
+## How to cite
+
+Mendoza, G. A. *Structural Friction and the Compression of Health Behavior: A
+Transaction Cost Model of Variance-Constrained Adherence.* Central California
+Health Foundation, 2026. https://github.com/Central-California-Health-Foundation/The-Structural-Friction-Model
+
+Released under **CC BY 4.0**. Attribution is a condition of the licence, not a
+courtesy: credit the author and link the repository wherever the framework, its
+specification or its results are used.
+

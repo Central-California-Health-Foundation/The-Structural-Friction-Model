@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you build on this framework, please cite it as below.
+title: "Structural Friction and the Compression of Health Behavior: A Transaction Cost Model of Variance-Constrained Adherence"
+type: report
+authors:
+  - family-names: Mendoza
+    given-names: Grant A.
+repository-code: "https://github.com/Central-California-Health-Foundation/The-Structural-Friction-Model"
+repository: "https://github.com/Central-California-Health-Foundation/The-Structural-Friction-Model"
+license: CC-BY-4.0
+year: 2026
+keywords:
+  - transaction costs
+  - structural friction
+  - health behaviour
+  - social determinants of health
+  - variance compression
