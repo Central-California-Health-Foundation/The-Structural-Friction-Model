@@ -1,0 +1,20 @@
+DATA AUDIT — Fresno structural-friction v2
+City tracts in map_fresno_city_tracts: 136
+ACS 5-year rows per vintage: 2020=136, 2021=136, 2022=136, 2023=136, 2024=136
+Tracts present in every 2020–2024 ACS vintage: 136 / 136
+PLACES 2025 city-tract join: 136 rows; missing any primary outcome: 0
+CalEnviroScreen 5.0 join: 136 asthma, 135 LBW (of 136)
+Missing ACS commute time: 2020:06019000602; 2021:06019000602. ACS 2020 and 2021 report 'N' (no estimate) for mean travel time in tract 06019000602 (workers 16+ = 162 and 161, respectively); 2022 and 2024 report 26.4 and 21.1 minutes. The extract treats 'N' as missing. This is not a boundary change.
+For 06019003401, ACS B17001 (poverty universe) and B27001 (health-insurance universe) totals are both 3,354 in 2020 and 4,437 in 2024; equality here is tract-specific, not a duplicate extraction. ACS age/sex total B01001 is 3,359 (2020) and 4,483 (2024).
+CalEnviroScreen 5.0 population characteristics use 2020–2024 ACS 5-year estimates; the downloaded data dictionary does not list indicator-specific data years for LBW, asthma, or CVD.
+Complete-case ΔTCI n: 135; anchored ΔTCI positive in 54 / 135 tracts (40.0%)
+Boundary crosswalk rows for 06019003401:
+|    geoid_10 |    geoid_20 |   arealand_part | name_10         | name_20            |
+|------------:|------------:|----------------:|:----------------|:-------------------|
+| 06019003400 | 06019003401 |          930298 | Census Tract 34 | Census Tract 34.01 |
+| 06019003400 | 06019003402 |          987139 | Census Tract 34 | Census Tract 34.02 |
+2019 ACS has 06019003400 only; 2020–2024 ACS vintages have 06019003401 and 06019003402 only.
+City tract map vintage counts: 2010 = 127 tracts; 2020 = 136 tracts. The 10-to-20 relationship crosswalk has 157 rows covering the 127 2010 tracts.
+2010 tract 06019003400 (Census Tract 34) had land area 1,917,437 m². Its 2020 successors split that area exactly: 06019003401 = 930,298 m² and 06019003402 = 987,139 m²; the two parts sum to 1,917,437 m².
+All ACS vintages used for the 2020–2024 panel use 2020 census-tract geography. The 2020-vs-2024 ΔTCI for 06019003401 is therefore not a 2010-to-2020 boundary-crossing artifact; comparisons extending to 2019 or earlier require the relationship file.
+The 2020 tract 06019003401 has 2020 land area 930,298 m² in the Census relationship file and 0.930291 km² in the city-tract geometry, matching the 06019003400→06019003401 areal part.

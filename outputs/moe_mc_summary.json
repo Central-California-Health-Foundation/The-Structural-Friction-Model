@@ -1,0 +1,45 @@
+{
+  "n_sim": 5000,
+  "n_ols_draws": 200,
+  "n_gamma_draws": 200,
+  "n_common_tracts": 135,
+  "observed_anchored_delta_raw": 4.801963209194213,
+  "observed_anchored_delta_z": 3.1729755191551443,
+  "observed_anchored_tci_raw": 6.516508016751723,
+  "observed_anchored_tci_z": 3.6067576167228705,
+  "observed_v1_raw_delta": 5.083231558957743,
+  "delta_z_median": 2.3524144159960505,
+  "delta_z_95ci": [
+    -0.25711551936037397,
+    4.662724288181926
+  ],
+  "delta_raw_median": 3.9966351813028833,
+  "delta_raw_95ci": [
+    -0.8069183990544643,
+    8.952517762902808
+  ],
+  "proportion_delta_z_gt_2": 0.6166,
+  "proportion_delta_z_gt_3": 0.3008,
+  "proportion_top_quartile": 0.9124,
+  "mc_ols_interaction_level_median": -0.1848269980796396,
+  "mc_ols_interaction_level_95ci": [
+    -0.2431328119775921,
+    -0.12933196090566632
+  ],
+  "mc_ols_interaction_delta_median": 0.04925106226729907,
+  "mc_ols_interaction_delta_95ci": [
+    -0.03251150052574963,
+    0.1304570184623185
+  ],
+  "n_ols_gamma_draws": 200,
+  "mc_gamma_level_median": -0.4985282955596052,
+  "mc_gamma_level_95ci": [
+    -0.6980813126964832,
+    -0.32606178300452704
+  ],
+  "mc_gamma_delta_median": -0.3002992381357822,
+  "mc_gamma_delta_95ci": [
+    -0.5854456518224183,
+    -0.0820906185795273
+  ]
+}

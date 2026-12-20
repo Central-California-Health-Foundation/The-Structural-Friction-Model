@@ -1,0 +1,2 @@
+n,sd,implied_se,se_sd_ratio,se_gt_sd,boot_sd_lo,boot_sd_hi,boot_p_sd_below_se,chi_sd_ci_lo,chi_sd_ci_hi,se_in_chi_ci,chi_p_sd_below_se,scope,quartile
+34,1.6674935560170208,1.9807923169267712,1.1878860399665332,True,1.0756053717756053,2.2675553433700326,0.8629,1.344961224138483,2.194884655846349,True,0.10776090072611341,Fresno city,Q4

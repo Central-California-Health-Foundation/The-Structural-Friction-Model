@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: If you build on this framework, please cite it as below.
-title: "Structural Friction and the Compression of Health Behavior: A Transaction Cost Model of Variance-Constrained Adherence"
+title: "Structural Friction and the Appearance of Variance Compression: MRP Precision, Low Birth Weight, and a Central Valley Test"
 type: report
 authors:
   - family-names: Mendoza
@@ -9,9 +9,15 @@ repository-code: "https://github.com/Central-California-Health-Foundation/The-St
 repository: "https://github.com/Central-California-Health-Foundation/The-Structural-Friction-Model"
 license: CC-BY-4.0
 year: 2026
+version: 3.0
+date-released: 2026-12-19
 keywords:
   - transaction costs
   - structural friction
   - health behaviour
   - social determinants of health
   - variance compression
+  - multilevel regression and poststratification
+  - MRP precision
+  - low birth weight
+  - Central Valley

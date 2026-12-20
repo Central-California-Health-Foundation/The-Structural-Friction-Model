@@ -1,0 +1,7 @@
+,commute_time,departures_per_1000_pop,transit_friction,headway_friction,tci_z,tci_physical
+commute_time,1.0,-0.0691,0.1312,0.087,0.5552,0.0634
+departures_per_1000_pop,-0.0691,1.0,-0.7595,-0.377,0.3038,-0.0273
+transit_friction,0.1312,-0.7595,1.0,0.3627,-0.2774,0.1686
+headway_friction,0.087,-0.377,0.3627,1.0,-0.0659,-0.0206
+tci_z,0.5552,0.3038,-0.2774,-0.0659,1.0,0.7193
+tci_physical,0.0634,-0.0273,0.1686,-0.0206,0.7193,1.0

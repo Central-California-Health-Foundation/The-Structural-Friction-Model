@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+# Internal AI-review prompts, drafts, and logs are kept locally, not published.
+outputs/helium_*

@@ -1,0 +1,38 @@
+{
+  "components": [
+    "commute_time",
+    "poverty_rate",
+    "uninsured_rate"
+  ],
+  "pc1_eigenvalue": 1.5087956324919578,
+  "pc1_explained_share": 0.5029318774973193,
+  "pc2_explained_share": 0.33153635127461295,
+  "pc3_explained_share": 0.1655317712280677,
+  "pc1_signed_loadings": {
+    "commute_time": -0.18009437804617007,
+    "poverty_rate": 0.705069532566277,
+    "uninsured_rate": 0.685888452478197
+  },
+  "pc1_abs_normalized_weights": {
+    "commute_time": 0.11463295704026083,
+    "poverty_rate": 0.44878805387443155,
+    "uninsured_rate": 0.43657898908530757
+  },
+  "correlation_matrix": {
+    "commute_time": {
+      "commute_time": 1.0,
+      "poverty_rate": -0.11843282099706169,
+      "uninsured_rate": -0.011850118216710098
+    },
+    "poverty_rate": {
+      "commute_time": -0.11843282099706169,
+      "poverty_rate": 1.0,
+      "uninsured_rate": 0.49192724023280476
+    },
+    "uninsured_rate": {
+      "commute_time": -0.011850118216710096,
+      "poverty_rate": 0.4919272402328047,
+      "uninsured_rate": 1.0
+    }
+  }
+}

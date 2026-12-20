@@ -1,0 +1,21 @@
+county_code,county_name,county_poverty_rate,county_poverty_rate_moe
+007,Butte,18.3,0.9
+011,Colusa,10.8,2.8
+019,Fresno,18.7,0.6
+021,Glenn,12.4,2.6
+029,Kern,19.0,0.8
+031,Kings,16.8,1.4
+035,Lassen,13.7,2.3
+039,Madera,19.9,1.9
+047,Merced,18.4,1.0
+063,Plumas,10.7,2.8
+067,Sacramento,12.6,0.4
+077,San Joaquin,12.6,0.5
+089,Shasta,13.0,1.0
+091,Sierra,12.3,7.8
+099,Stanislaus,13.1,0.7
+101,Sutter,14.8,1.6
+103,Tehama,15.4,2.0
+107,Tulare,17.8,1.0
+113,Yolo,16.3,0.8
+115,Yuba,15.3,1.7

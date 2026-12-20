@@ -1,0 +1,9 @@
+PLACES CV rows: 1582
+CES CV rows: 1583
+ACS CV rows per year: {2020: 1583, 2021: 1583, 2022: 1583, 2023: 1583, 2024: 1583}
+Demographics CV rows: 1583
+County poverty rows: 20
+City validation: n = 136 max demographic diff = 2.042810365310288e-14 max ACS-width diff = 0.0
+PLACES∩CES: 1582 PLACES∩CES∩ACS2024∩demo: 1582
+PLACES-only tracts: []
+CES-only tracts: ['06107004000']

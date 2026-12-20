@@ -1,0 +1,11 @@
+ERROR 1: PROJ: proj_create_from_database: Open of /home/grant/miniconda/envs/spatialml/share/proj failed
+/home/grant/miniconda/envs/spatialml/lib/python3.11/site-packages/spreg/ml_error.py:184: RuntimeWarning: Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.
+  res = minimize_scalar(
+/home/grant/miniconda/envs/spatialml/lib/python3.11/site-packages/spreg/ml_error.py:184: RuntimeWarning: Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.
+  res = minimize_scalar(
+/home/grant/miniconda/envs/spatialml/lib/python3.11/site-packages/spreg/ml_error.py:184: RuntimeWarning: Method 'bounded' does not support relative tolerance in x; defaulting to absolute tolerance.
+  res = minimize_scalar(
+Wrote: analysis_stdout.txt, boundary_crosswalk.csv, cdph_county_prenatal_education.csv, cdph_county_prenatal_series.csv, data_audit.txt, figures, figures_stdout.txt, helium_prompt.md, helium_prompt_round2.md, helium_review.md, helium_review_meta.txt, helium_review_round2.md, helium_review_round2_meta.txt, helium_review_status.json, helium_round2_run.log, helium_run.log, moe_mc_summary.json, pca_2020_summary.json, pca_summary.json, regression_outputs.json, regression_outputs.md, table_archetypes.csv, table_component_adjusted.csv, table_component_models.csv, table_cvd_drop.csv, table_demographic_adjusted.csv, table_demographic_predictors.csv, table_demographic_r2.csv, table_descriptives.csv, table_drop_outlier.csv, table_logit_checkup.csv, table_main_primary.csv, table_outcomes.csv, table_outcomes_scaled.csv, table_outlier_context.csv, table_outlier_moe.csv, table_pca_2020_loadings.csv, table_pca_2020_models.csv, table_pca_loadings.csv, table_pca_models.csv, table_population_weighted.csv, table_precision_sensitivity.csv, table_spatial_error.csv, table_spatial_moran.csv
+main rows 2
+primary checkup TCI gamma1 -0.5770970855591107 p 1.9804935222387108e-06 boot -0.9979360341865294 -0.26154508403277865
+primary checkup delta gamma1 -0.37588631859472105 p 0.001788502384654631 boot -0.8935067686577095 0.058153977499999544

@@ -1,0 +1,13 @@
+ERROR 1: PROJ: proj_create_from_database: Open of /home/grant/miniconda/envs/spatialml/share/proj failed
+GTFS stops: 1480 Stops mapped inside Fresno city: 1466 unmapped: 14 Fresno city tracts: 136
+Active weekday services: {'270.0.1'}
+Tracts with zero weekday departures: 13
+       weekday_departures  departures_per_1000_pop  median_stop_headway_min  served_stops
+count              136.00                   136.00                   123.00        136.00
+mean               435.12                   106.92                    25.33         10.78
+std                345.01                    92.07                     8.05          7.65
+min                  0.00                     0.00                    10.28          0.00
+25%                165.50                    38.21                    15.00          4.75
+50%                388.50                    92.20                    30.00         10.00
+75%                635.25                   153.03                    30.00         16.25
+max               1831.00                   520.47                    60.00         38.00
